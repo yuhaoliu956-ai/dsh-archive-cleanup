@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Archive & cleanup",
+    "description": "Adds an Archive & cleanup panel with 7/30-day retention policies, manual deletion, a work-file ledger, and the system recycle bin.",
+    "detail": "docs/DETAIL.md"
+  }
+}

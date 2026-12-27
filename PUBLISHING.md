@@ -10,13 +10,11 @@
 
 建议仓库名：`dsh-archive-cleanup`，公开仓库（public）。
 
-目标仓库：<https://github.com/yuhaoliu956-ai/dsh-archive-cleanup>。在 GitHub 建好空仓库后，在插件目录执行：
+目标仓库：<https://github.com/yuhaoliu956-ai/dsh-archive-cleanup>。
+
+本目录已经在本地初始化 Git 仓库（分支 `main`，首个提交 `3750da3`），`origin` 也指向了上面的仓库地址。在 GitHub 上创建公开的空仓库 `dsh-archive-cleanup`（不要勾选 README、.gitignore 或 License），然后在本目录执行：
 
 ```powershell
-git init -b main
-git add .
-git commit -m "feat: archive cleanup plugin with attachment recycling"
-git remote add origin https://github.com/yuhaoliu956-ai/dsh-archive-cleanup.git
 git push -u origin main
 ```
 

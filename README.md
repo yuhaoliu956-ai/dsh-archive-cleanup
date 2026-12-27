@@ -4,15 +4,15 @@ DeepSeek Harness 的归档与清理插件。
 
 ## 安装
 
-在 DSH 的 Plugins 页面选择 **Add plugin**，指向本目录：
+需要 DSH `0.4.0-rc.1`（`engines.dsh: ^0.4.0-rc.1`）。在 DSH 左侧 **Plugins → Add plugin** 中填写 GitHub 仓库地址（也可以使用带 `.git` 或 `git+https://` 的地址）：
 
 ```text
-C:\Users\15843\Documents\deepseek-harness\default-workspace\dsh-archive-cleanup
+https://github.com/yuhaoliu956-ai/dsh-archive-cleanup
 ```
 
-安装后重启或刷新 DSH。左侧“插件”下面会出现“归档与清理”。
+安装后重启或刷新 DSH，左侧“插件”下面会出现“归档与清理”。如果提示“接口还没加载”或新按钮没出现，到 **Plugins** 把“归档与清理”停用再启用一次。
 
-如果插件已经发布到 npm 或 GitHub，也可以在 **Add plugin** 里填写包名或仓库地址安装（需先满足仓库里的发布配置）。
+网络无法访问 GitHub 时，可以在仓库页选择 **Code → Download ZIP**，解压后在 **Add plugin** 里填写解压后的文件夹绝对路径。插件目前没有发布到 npm，所以不要只填 `dsh-archive-cleanup`。
 
 ## 使用
 
